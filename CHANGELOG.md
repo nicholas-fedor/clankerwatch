@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **release:** Install the plasmoid directories with mode 0755 by @nicholas-fedor in [#100](https://github.com/nicholas-fedor/clankerwatch/pull/100)
+
 ### Chores
 
 - **deps:** Update go module directive to v1.27.5 by @renovate[bot] in [#98](https://github.com/nicholas-fedor/clankerwatch/pull/98)
