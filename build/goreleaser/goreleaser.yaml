@@ -109,6 +109,7 @@ nfpms:
       - apk
       - archlinux
     bindir: /usr/bin
+    umask: 0o022
     section: utils
     priority: optional
     mtime: "{{ .CommitDate }}"
@@ -134,8 +135,6 @@ nfpms:
       - src: plasmoid/
         dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/
         type: tree
-        file_info:
-          mode: 0644
       - src: build/package/config.example.yaml
         dst: /usr/share/doc/clankerwatch/config.example.yaml
         file_info:
