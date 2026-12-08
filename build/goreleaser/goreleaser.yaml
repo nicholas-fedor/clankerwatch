@@ -87,11 +87,17 @@ archives:
 # https://goreleaser.com/customization/package/nfpm/
 #
 # Attaches .deb, .rpm, .apk, and Arch packages to the GitHub Release.
-# File names match the archives (no ConventionalFileName: GitHub rewrites
-# '~' and would invalidate checksums).
+# Their file names follow the archive template instead of ConventionalFileName.
+# GitHub replaces the '~' that ConventionalFileName puts in prerelease
+# versions, and the renamed assets would no longer match checksums.txt.
 #
-# The unit has no [Install] section: the D-Bus activation file starts it when
-# the widget first reads the bus name, so nothing needs enabling.
+# The user unit has no [Install] section because D-Bus activation starts the
+# daemon the first time the widget reads its bus name.
+#
+# Each widget directory and file is its own entry so the packages install 0755
+# directories and 0644 files whatever modes the checkout has. A tree entry
+# would give its directories the same mode as its files. A new directory under
+# plasmoid/ needs its own entries here.
 ################################################################################
 nfpms:
   - id: clankerwatch
@@ -109,7 +115,6 @@ nfpms:
       - apk
       - archlinux
     bindir: /usr/bin
-    umask: 0o022
     section: utils
     priority: optional
     mtime: "{{ .CommitDate }}"
@@ -132,9 +137,34 @@ nfpms:
         dst: /usr/share/dbus-1/services/com.nickfedor.ClankerWatch1.service
         file_info:
           mode: 0644
-      - src: plasmoid/
-        dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/
-        type: tree
+      - dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch
+        type: dir
+        file_info:
+          mode: 0755
+      - dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/contents
+        type: dir
+        file_info:
+          mode: 0755
+      - dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/contents/config
+        type: dir
+        file_info:
+          mode: 0755
+      - dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/contents/ui
+        type: dir
+        file_info:
+          mode: 0755
+      - src: plasmoid/metadata.json
+        dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/metadata.json
+        file_info:
+          mode: 0644
+      - src: plasmoid/contents/config/*
+        dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/contents/config/
+        file_info:
+          mode: 0644
+      - src: plasmoid/contents/ui/*
+        dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/contents/ui/
+        file_info:
+          mode: 0644
       - src: build/package/config.example.yaml
         dst: /usr/share/doc/clankerwatch/config.example.yaml
         file_info:
