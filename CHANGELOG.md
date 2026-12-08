@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- **deps:** Update go module directive to v1.27.5 by @renovate[bot] in [#98](https://github.com/nicholas-fedor/clankerwatch/pull/98)
+- **deps:** Update go module directive to v1.27.5 by @renovate[bot] in [#97](https://github.com/nicholas-fedor/clankerwatch/pull/97)
 - **deps:** Update step-security/harden-runner action to v2.24.0 by @renovate[bot] in [#95](https://github.com/nicholas-fedor/clankerwatch/pull/95)
 - **deps:** Update sigstore/cosign-installer action to v4.1.4 by @renovate[bot] in [#92](https://github.com/nicholas-fedor/clankerwatch/pull/92)
 - **deps:** Update github/codeql-action action to v4.39.5 by @renovate[bot] in [#91](https://github.com/nicholas-fedor/clankerwatch/pull/91)
