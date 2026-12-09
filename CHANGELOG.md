@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Chores
+
+- **deps:** Update module golang.org/x/sys to v0.51.0 by @renovate[bot] in [#103](https://github.com/nicholas-fedor/clankerwatch/pull/103)
+- **deps:** Update github/codeql-action action to v4.39.6 by @renovate[bot] in [#102](https://github.com/nicholas-fedor/clankerwatch/pull/102)
+
+## [0.1.5] - 2026-12-08
+
 ### Fixed
 
 - **release:** Install the plasmoid directories with mode 0755 by @nicholas-fedor in [#100](https://github.com/nicholas-fedor/clankerwatch/pull/100)
@@ -122,7 +129,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.4...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.5...HEAD)
+- [0.1.5](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.4...v0.1.5)
 - [0.1.4](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.3...v0.1.4)
 - [0.1.3](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.2...v0.1.3)
 - [0.1.2](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.1...v0.1.2)
