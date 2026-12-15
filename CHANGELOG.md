@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- **deps:** Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#108](https://github.com/nicholas-fedor/clankerwatch/pull/108)
 - **deps:** Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#106](https://github.com/nicholas-fedor/clankerwatch/pull/106)
 - **deps:** Update github/codeql-action action to v4.39.7 by @renovate[bot] in [#105](https://github.com/nicholas-fedor/clankerwatch/pull/105)
 - **deps:** Update module golang.org/x/sys to v0.51.0 by @renovate[bot] in [#103](https://github.com/nicholas-fedor/clankerwatch/pull/103)
