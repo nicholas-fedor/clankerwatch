@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- **deps:** Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#112](https://github.com/nicholas-fedor/clankerwatch/pull/112)
 - **deps:** Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#110](https://github.com/nicholas-fedor/clankerwatch/pull/110)
 - **deps:** Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#108](https://github.com/nicholas-fedor/clankerwatch/pull/108)
 - **deps:** Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#106](https://github.com/nicholas-fedor/clankerwatch/pull/106)
