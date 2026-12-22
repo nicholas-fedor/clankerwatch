@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- **deps:** Update nicholas-fedor/go-proxy-pull-action action to v1.1.53 by @renovate[bot] in [#117](https://github.com/nicholas-fedor/clankerwatch/pull/117)
 - **deps:** Update securego/gosec action to v2.31.0 by @renovate[bot] in [#115](https://github.com/nicholas-fedor/clankerwatch/pull/115)
 - **deps:** Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#112](https://github.com/nicholas-fedor/clankerwatch/pull/112)
 - **deps:** Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#110](https://github.com/nicholas-fedor/clankerwatch/pull/110)
