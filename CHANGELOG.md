@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- **deps:** Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#114](https://github.com/nicholas-fedor/clankerwatch/pull/114)
 - **deps:** Update nicholas-fedor/govulncheck-action action to v1.1.4 by @renovate[bot] in [#123](https://github.com/nicholas-fedor/clankerwatch/pull/123)
 - **deps:** Update codecov/codecov-action action to v7.2.0 by @renovate[bot] in [#121](https://github.com/nicholas-fedor/clankerwatch/pull/121)
 - **deps:** Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#119](https://github.com/nicholas-fedor/clankerwatch/pull/119)
