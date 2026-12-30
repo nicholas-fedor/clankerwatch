@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- **deps:** Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#128](https://github.com/nicholas-fedor/clankerwatch/pull/128)
 - **deps:** Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#126](https://github.com/nicholas-fedor/clankerwatch/pull/126)
 - **deps:** Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#114](https://github.com/nicholas-fedor/clankerwatch/pull/114)
 - **deps:** Update nicholas-fedor/govulncheck-action action to v1.1.4 by @renovate[bot] in [#123](https://github.com/nicholas-fedor/clankerwatch/pull/123)
