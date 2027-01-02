@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **release:** Ship the widget with its version and metadata by @nicholas-fedor in [#134](https://github.com/nicholas-fedor/clankerwatch/pull/134)
+
 ### Chores
 
 - Bump copyright year to 2027 by @nicholas-fedor in [#132](https://github.com/nicholas-fedor/clankerwatch/pull/132)
