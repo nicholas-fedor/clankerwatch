@@ -225,7 +225,8 @@ tasks:
       - systemctl --user daemon-reload
       - busctl --user call org.freedesktop.DBus /org/freedesktop/DBus org.freedesktop.DBus ReloadConfig >/dev/null
       - systemctl --user try-restart clankerwatch.service
-      - kpackagetool6 -t Plasma/Applet -u plasmoid >/dev/null 2>&1 || kpackagetool6 -t Plasma/Applet -i plasmoid
+      - build/plasmoid/stage.sh {{.VERSION}}
+      - kpackagetool6 -t Plasma/Applet -u bin/plasmoid >/dev/null 2>&1 || kpackagetool6 -t Plasma/Applet -i bin/plasmoid
 
   update:
     desc: "Reinstall from this checkout, restart the daemon, and reload plasmashell if the widget changed"

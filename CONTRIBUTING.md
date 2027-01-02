@@ -98,7 +98,7 @@ clankerwatch has two halves that talk over the D-Bus session bus. The daemon own
 | `internal/daemon` | The operations each command runs, wired from the packages above |
 | `internal/config`, `internal/state` | The settings with their validation, and the state kept across restarts |
 | `plasmoid/` | The Plasma widget, written in QML only |
-| `build/` | Tool configs, plus the systemd unit, D-Bus activation file, and example settings under `build/package/` |
+| `build/` | Tool configs, plus the systemd unit, D-Bus activation file, and example settings under `build/package/`. `build/plasmoid/stage.sh` sets the widget version for installs and releases |
 | `test/qml/` | The widget's QML tests |
 | `tools/docgen` | The generator for the CLI reference |
 | `docs/` | The documentation site |
