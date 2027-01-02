@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **release:** Switch to install-cosign-action by @nicholas-fedor in [#136](https://github.com/nicholas-fedor/clankerwatch/pull/136)
 
+### Chores
+
+- **deps:** Update peter-evans/create-pull-request action to v8.1.7 by @renovate[bot] in [#138](https://github.com/nicholas-fedor/clankerwatch/pull/138)
+
 ## [0.1.6] - 2027-01-02
 
 ### Fixed
