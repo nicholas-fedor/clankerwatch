@@ -11,6 +11,13 @@ set -eu
 version=${1:?usage: stage.sh <version>}
 version=${version#v}
 
+case $version in
+  '' | *[!0-9A-Za-z.+-]*)
+    echo "stage.sh: invalid version '$version': use only letters, digits, '.', '+' and '-'" >&2
+    exit 1
+    ;;
+esac
+
 cd "$(dirname "$0")/../.."
 rm -rf bin/plasmoid
 mkdir -p bin
