@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Bump copyright year to 2027 by @nicholas-fedor in [#132](https://github.com/nicholas-fedor/clankerwatch/pull/132)
 - **deps:** Update peter-evans/create-pull-request action to v8.1.6 by @renovate[bot] in [#130](https://github.com/nicholas-fedor/clankerwatch/pull/130)
 - **deps:** Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#128](https://github.com/nicholas-fedor/clankerwatch/pull/128)
 - **deps:** Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#126](https://github.com/nicholas-fedor/clankerwatch/pull/126)
