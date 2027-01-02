@@ -23,6 +23,17 @@ version: 2
 project_name: "clankerwatch"
 
 ################################################################################
+# Global Hooks
+# https://goreleaser.com/customization/general/hooks/
+#
+# Writes the widget to bin/plasmoid with the release version in its metadata.
+# The archives and packages take the widget from there.
+################################################################################
+before:
+  hooks:
+    - build/plasmoid/stage.sh {{ .Version }}
+
+################################################################################
 # Verifiable Builds (Supply Chain Security)
 # https://goreleaser.com/customization/builds/verifiable_builds/
 ################################################################################
@@ -64,6 +75,9 @@ builds:
 #
 # The archive carries the unit files and the widget so a manual install has
 # everything the packages install.
+#
+# Directories are listed by name because a dir/**/* glob skips the files
+# directly inside dir.
 ################################################################################
 archives:
   - formats: ["tar.gz"]
@@ -77,8 +91,11 @@ archives:
     files:
       - LICENSE.md
       - README.md
-      - build/package/**/*
-      - plasmoid/**/*
+      - build/package
+      - src: bin/plasmoid
+        dst: plasmoid
+        info:
+          mtime: "{{ .CommitDate }}"
     builds_info:
       mtime: "{{ .CommitDate }}"
 
@@ -153,15 +170,15 @@ nfpms:
         type: dir
         file_info:
           mode: 0755
-      - src: plasmoid/metadata.json
+      - src: bin/plasmoid/metadata.json
         dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/metadata.json
         file_info:
           mode: 0644
-      - src: plasmoid/contents/config/*
+      - src: bin/plasmoid/contents/config/*
         dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/contents/config/
         file_info:
           mode: 0644
-      - src: plasmoid/contents/ui/*
+      - src: bin/plasmoid/contents/ui/*
         dst: /usr/share/plasma/plasmoids/com.nickfedor.clankerwatch/contents/ui/
         file_info:
           mode: 0644
