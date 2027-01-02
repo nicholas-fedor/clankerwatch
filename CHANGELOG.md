@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Continuous Integration
+
+- **release:** Switch to install-cosign-action by @nicholas-fedor in [#136](https://github.com/nicholas-fedor/clankerwatch/pull/136)
+
+## [0.1.6] - 2027-01-02
+
 ### Fixed
 
 - **release:** Ship the widget with its version and metadata by @nicholas-fedor in [#134](https://github.com/nicholas-fedor/clankerwatch/pull/134)
@@ -148,7 +154,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.5...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.6...HEAD)
+- [0.1.6](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.5...v0.1.6)
 - [0.1.5](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.4...v0.1.5)
 - [0.1.4](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.3...v0.1.4)
 - [0.1.3](https://github.com/nicholas-fedor/clankerwatch/compare/v0.1.2...v0.1.3)
